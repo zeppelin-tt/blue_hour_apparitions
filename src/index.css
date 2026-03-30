@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;500&family=Inter:wght@300;400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-dark: #0A1525;
+  --bg-surface: #0F1D32;
+  --bg-card: #122036;
+  --bg-card-hover: #1A2D4A;
+  --text-primary: #D4E6F5;
+  --text-secondary: #7A9AB8;
+  --text-muted: #3D5870;
+  --text-dim: #223345;
+  --accent-blue: #3B6EA0;
+  --accent-blue-bright: #5A8EC2;
+  --horizon-warm: #C49240;
+  --border-default: #142038;
+  --border-strong: #1C2E45;
+  --border-subtle: #0E1A2C;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
